@@ -1,0 +1,12 @@
+{
+  "name": "city-tycoon-full",
+  "version": "1.0.0",
+  "private": true,
+  "description": "4-player real-time online Monopoly-style board game",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
